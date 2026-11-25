@@ -223,6 +223,7 @@ All demo text in these templates is made up. Replace it with your own script, an
 | 105 | Self-drawing handwriting (stroke by stroke, Bangla shaped with harfbuzz) | Titles, quotes, signatures, "handwritten note" hooks | ✅ `Handwriting` (uses Tegaki, MIT) |
 | 106 | Rolling-reel number (digits roll, staggered, separators slide) | Subscriber/view milestones, stats, prices | ✅ `RollingNumber` (technique from number-flow) |
 | 107 | Shape burst (shock ring + swirling shapes + bouncing word) | Emphasis hits, likes, reactions, "WOW" moments | ✅ `ShapeBurst` (technique from mo·js) |
+| 108 | Procedural gradient loop (drifting colour blobs, seamless loop, film grain) | Backgrounds, intros, quote/title cards, branded loops | ✅ `GradientLoop` (+ `GradientBackdrop` component, presets: sunset, ocean, aurora, candy, bangladesh) |
 
 See [GITHUB_TOP_RESOURCES.md](GITHUB_TOP_RESOURCES.md) for the libraries and the `motion-techniques` skill for how each technique maps to Remotion.
 ## Bangla (বাংলা) support

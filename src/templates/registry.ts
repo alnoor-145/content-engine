@@ -91,6 +91,7 @@ import { ArchiveFilm, archiveFilmSchema } from "./ArchiveFilm";
 import { Handwriting, handwritingSchema, lineSeconds } from "./Handwriting";
 import { RollingNumber, rollingNumberSchema } from "./RollingNumber";
 import { ShapeBurst, shapeBurstSchema } from "./ShapeBurst";
+import { GRADIENT_PRESETS, GradientLoop, gradientLoopSchema } from "./GradientLoop";
 
 export type TemplateDef = {
   id: string;
@@ -395,4 +396,6 @@ export const TEMPLATES: TemplateDef[] = [
   def({ id: "ShapeBurst", styles: [107, 45], component: ShapeBurst, schema: shapeBurstSchema, duration: (p) => Math.max(...p.bursts.map((b) => b.at)) + 60,
     defaultProps: { shape: "mix", count: 16, swirl: 0.6, colors: ["#FFD84D", "#FF4D6D", "#4DD4FF", "#7CFFB2"], background: "#0B0F1A", bursts: [
       { text: "WOW", at: 5, x: 0.5, y: 0.4 }, { text: "❤️", at: 45, x: 0.3, y: 0.62 }, { text: "১০০%", at: 75, x: 0.68, y: 0.6 }] } }),
+  def({ id: "GradientLoop", styles: [108, 44], component: GradientLoop, schema: gradientLoopSchema, duration: (p) => Math.round(p.loopSeconds * 30) * p.loops,
+    defaultProps: { palette: [...GRADIENT_PRESETS.sunset], background: "#1A0B2E", blobs: 5, loopSeconds: 4, loops: 2, softness: 0.7, grain: 0.6, seed: 3, title: "নতুন পর্ব", subtitle: "Gradient loop background" } }),
 ];
