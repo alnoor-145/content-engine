@@ -9,7 +9,7 @@ Each style lists the video use case it fits best and how the engine covers it:
 
 Formats: YouTube 16:9 · Shorts/Reels 9:16 · Facebook 1:1 and 4:5.
 
-**Coverage: 96 of 100 styles** (73 ✅ built, 23 🔧 by settings). Not covered by code: #80 match cut (edit your own footage), #94 Rive (needs a `.riv` file from the Rive editor), #95 frame-by-frame and #96 rotoscope (drawn by hand in Krita/OpenToonz).
+**Coverage: 100 of 100 styles** (77 ✅ built, 23 🔧 by settings). Styles that need your own material (#80 photos, #94 a `.riv` file, #95 drawings, #96 footage) have templates that play it, plus a built-in demo.
 
 ## A. Typography (1–15)
 
@@ -119,7 +119,7 @@ Formats: YouTube 16:9 · Shorts/Reels 9:16 · Facebook 1:1 and 4:5.
 | 77 | Glitch transition | Tech, gaming | 🔧 `GlitchText` |
 | 78 | Ink / paint splash | Art, lifestyle | ✅ `TransitionsReel2` (`inkSplash`) |
 | 79 | Light leak / film burn | Cinematic vlogs | ✅ `TransitionsReel2` (`lightLeak`) |
-| 80 | Match cut | Storytelling | manual (edit with your footage) |
+| 80 | Match cut | Storytelling | ✅ `MatchCut` (drawn motifs or your photos with a focus point) |
 
 All of #75–79 are reusable presentations in `src/transitions/custom.tsx`.
 
@@ -145,9 +145,9 @@ All of #75–79 are reusable presentations in `src/transitions/custom.tsx`.
 | # | Style | Best for | Engine |
 |---|---|---|---|
 | 93 | Lottie animations | Icons, characters, micro-interactions | ✅ `LottieScene` |
-| 94 | Rive state-machine characters | Interactive mascots | 🗺️ planned (needs a `.riv` file; add `@remotion/rive`) |
-| 95 | Frame-by-frame (cel) | Premium storytelling | *external*: draw in Krita/OpenToonz, import PNG sequence |
-| 96 | Rotoscope | Music videos | *external* |
+| 94 | Rive state-machine characters | Interactive mascots | ✅ `RiveScene` (plays your `.riv` file via `@remotion/rive`) |
+| 95 | Frame-by-frame (cel) | Premium storytelling | ✅ `Flipbook` (plays your PNG sequence on twos; built-in hand-drawn demo) |
+| 96 | Rotoscope | Music videos | ✅ `Rotoscope` (traced ink + flat colour from your footage, on twos, line boil) |
 | 97 | Cut-out puppet (Moho/Duik style) | Story channels | 🔧 export the rig to Lottie, play in `LottieScene` |
 | 98 | Pixel art | Gaming, retro | ✅ `PixelArt` |
 | 99 | Stop-motion look | Crafts, kids | ✅ `ClayScene` (`stepFrames: 2`) |
@@ -189,7 +189,8 @@ All of #75–79 are reusable presentations in `src/transitions/custom.tsx`.
 | Explainer / education | `RoughSketch`, `LineDraw`, `Flowchart`, `HighlightText`, `Timeline`, `ListReveal` |
 | Math / science | `Equation`, `LineChart`, `ExplodedView` |
 | News / facts | `NewsTicker`, `MapHeatmap`, `Globe`, `StatCounter`, `Pictogram` |
-| History / travel / geography | `MapRoute`, `MapHeatmap`, `Timeline`, `PhotoFX` (parallax, Ken Burns) |
+| History / travel / geography | `MapRoute`, `MapHeatmap`, `Timeline`, `PhotoFX` (parallax, Ken Burns), `ArchiveFilm` |
+| Documentary / investigation / true story | `NewspaperReveal`, `EvidenceBoard`, `RedactedDoc`, `ArchiveFilm`, `EarthZoom`, `Timeline`, `StatCounter`, `MatchCut` (see the `documentary-motion` skill) |
 | Data / statistics | `BarChartRace`, `LineChart`, `DonutChart`, `BarChart`, `Pictogram` |
 | Motivation / quotes | `QuoteCard`, `HighlightText`, `KineticText`, `LiquidBlob`, `PhotoFX` (duotone) |
 | Tech / gaming / coding | `CodeBlock`, `DeviceMockup`, `GlitchText`, `PixelArt`, `VoxelWorld`, `ThreeDHero` |
@@ -203,6 +204,18 @@ All of #75–79 are reusable presentations in `src/transitions/custom.tsx`.
 | Geography / travel / "where is it" | `MapSearch`, `EarthZoom`, `CountryProfile`, `CountryCompare`, `ZoomChain` |
 | Channel branding | `TitleCard`, `MorphShapes`, `TextOnPath`, `MaskReveal`, `SplitFlap`, `SubscribeCTA` |
 
+## Documentary toolkit (101–104, added 2026-11-26)
+
+Beyond the original 100: the visual vocabulary of investigation and history videos.
+
+| # | Style | Best for | Engine |
+|---|---|---|---|
+| 101 | Newspaper headline reveal (spinning clippings) | Public reaction at the time | ✅ `NewspaperReveal` |
+| 102 | Evidence / investigation board (pins, red string, camera tour) | Connecting people and events | ✅ `EvidenceBoard` |
+| 103 | Redaction reveal (black bars wipe off, stamp) | Secrets, hidden details, open loops | ✅ `RedactedDoc` (mark words with `[[...]]`) |
+| 104 | Old film archive look (grain, flicker, gate weave, scratches, sprockets) | "This is old footage" | ✅ `ArchiveFilm` |
+
+All demo text in these templates is made up. Replace it with your own script, and never use a real publication's name or logo.
 ## Bangla (বাংলা) support
 
 Every template renders Bangla text with the **Hind Siliguri** font, loaded automatically. Per-character effects (`Typewriter`, `ScrambleText`, `SplitFlap`) split text by grapheme, so conjuncts like ক্ষ, স্ত্র and ন্ট stay intact. Mixed Bangla + English text works too. Display fonts that have no Bangla glyphs (Caveat in `RoughSketch`, Press Start 2P in `PixelArt`) fall back to Hind Siliguri for Bangla characters.

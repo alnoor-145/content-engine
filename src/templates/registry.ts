@@ -80,6 +80,14 @@ import { CountryHighlight, countryHighlightSchema } from "./CountryHighlight";
 import { MapArcs, mapArcsSchema } from "./MapArcs";
 import { MapTour, mapTourSchema } from "./MapTour";
 import { StormTrack, stormTrackSchema } from "./StormTrack";
+import { MatchCut, matchCutSchema } from "./MatchCut";
+import { Flipbook, flipbookSchema } from "./Flipbook";
+import { Rotoscope, rotoscopeSchema } from "./Rotoscope";
+import { RiveScene, riveSceneSchema } from "./RiveScene";
+import { NewspaperReveal, newspaperRevealSchema } from "./NewspaperReveal";
+import { EvidenceBoard, evidenceBoardSchema } from "./EvidenceBoard";
+import { RedactedDoc, redactedDocSchema } from "./RedactedDoc";
+import { ArchiveFilm, archiveFilmSchema } from "./ArchiveFilm";
 
 export type TemplateDef = {
   id: string;
@@ -334,4 +342,45 @@ export const TEMPLATES: TemplateDef[] = [
       { country: "Bhutan", label: "ভুটান", note: "" }, { country: "India", label: "ভারত", note: "" },
       { country: "Maldives", label: "মালদ্বীপ", note: "" }, { country: "Nepal", label: "নেপাল", note: "" },
       { country: "Pakistan", label: "পাকিস্তান", note: "" }, { country: "Sri Lanka", label: "শ্রীলঙ্কা", note: "" }] } }),
+
+  // ── Batch 8: the last 4 styles (100/100) ──────────────────────────────
+  def({ id: "MatchCut", styles: [80], component: MatchCut, schema: matchCutSchema, duration: (p) => p.shots.length * p.framesPerShot,
+    defaultProps: { framesPerShot: 24, flash: true, shots: [
+      { label: "সূর্য", motif: "sun", src: "", focusX: 0.5, focusY: 0.5 },
+      { label: "কমলা", motif: "orange", src: "", focusX: 0.5, focusY: 0.5 },
+      { label: "চোখ", motif: "eye", src: "", focusX: 0.5, focusY: 0.5 },
+      { label: "গ্রহ", motif: "planet", src: "", focusX: 0.5, focusY: 0.5 },
+      { label: "পয়সা", motif: "coin", src: "", focusX: 0.5, focusY: 0.5 },
+      { label: "ঘড়ি", motif: "clock", src: "", focusX: 0.5, focusY: 0.5 }] } }),
+  def({ id: "Flipbook", styles: [95, 99], component: Flipbook, schema: flipbookSchema, duration: (p) => (p.srcPattern ? p.frameCount * p.hold * (p.loop ? 3 : 1) : 120),
+    defaultProps: { title: "Frame by frame", srcPattern: "", frameCount: 12, startNumber: 1, hold: 2, loop: true, onionSkin: false, paper: "cream", inkColor: "#2B2118", fillColor: "#FF6B4A" } }),
+  def({ id: "Rotoscope", styles: [96, 57], component: Rotoscope, schema: rotoscopeSchema, duration: () => 150,
+    defaultProps: { src: "demo-photo.jpg", look: "color", hold: 2, levels: 5, lineStrength: 1.2, boil: 3, title: "Rotoscope", subtitle: "Your footage, hand-traced" } }),
+  def({ id: "RiveScene", styles: [94], component: RiveScene, schema: riveSceneSchema, duration: () => 150,
+    defaultProps: { src: "", artboard: "", animation: "", fit: "contain", background: "#0B0F1A", title: "", subtitle: "" } }),
+
+  // ── Batch 9: documentary toolkit (demo text is made up; replace with your script) ──
+  def({ id: "NewspaperReveal", styles: [101], component: NewspaperReveal, schema: newspaperRevealSchema, duration: (p) => p.clippings.length * p.framesPerClipping + 60,
+    defaultProps: { masthead: "দৈনিক সময়রেখা", date: "১২ মার্চ ১৯৭২", framesPerClipping: 30, clippings: [
+      { headline: "শহরে চাঞ্চল্য", subhead: "ডেমো শিরোনাম — নিজের স্ক্রিপ্ট দিয়ে বদলান", src: "" },
+      { headline: "তদন্ত শুরু", subhead: "", src: "demo-photo.jpg" },
+      { headline: "রহস্য আজও অমীমাংসিত", subhead: "৫০ বছর পর নতুন প্রশ্ন", src: "" }] } }),
+  def({ id: "EvidenceBoard", styles: [102], component: EvidenceBoard, schema: evidenceBoardSchema, duration: (p) => 20 + p.items.length * p.framesPerItem + 70,
+    defaultProps: { title: "", framesPerItem: 40, items: [
+      { kind: "photo", label: "অজানা ব্যক্তি", src: "", x: 0.3, y: 0.3 },
+      { kind: "note", label: "শেষ দেখা: রাত ১০টা", src: "", x: 0.68, y: 0.25 },
+      { kind: "doc", label: "চিঠি #৩", src: "", x: 0.5, y: 0.62 },
+      { kind: "photo", label: "ঘটনাস্থল", src: "demo-photo.jpg", x: 0.22, y: 0.7 },
+      { kind: "note", label: "গাড়ির নম্বর?", src: "", x: 0.8, y: 0.66 }],
+      links: [[0, 1], [0, 2], [2, 3], [1, 4], [2, 4]] } }),
+  def({ id: "RedactedDoc", styles: [103], component: RedactedDoc, schema: redactedDocSchema, duration: (p) => {
+      const secrets = p.paragraphs.join(" ").match(/\[\[[^\]]+\]\]/g)?.length ?? 0;
+      return p.revealStart + secrets * p.framesPerReveal + 60;
+    },
+    defaultProps: { heading: "গোপন প্রতিবেদন", reference: "REF 1972/04-B", stamp: "গোপন", revealStart: 45, framesPerReveal: 18, paragraphs: [
+      "প্রতিবেদন অনুযায়ী ঘটনাটি ঘটে [[রাত ১০টা ৪০ মিনিটে]], শহরের [[পুরনো রেলস্টেশনের]] কাছে।",
+      "প্রত্যক্ষদর্শী ছিলেন [[তিনজন]], কিন্তু তাঁদের বক্তব্য কখনো প্রকাশ করা হয়নি।",
+      "(ডেমো লেখা — নিজের স্ক্রিপ্ট দিয়ে বদলান)"] } }),
+  def({ id: "ArchiveFilm", styles: [104], component: ArchiveFilm, schema: archiveFilmSchema, duration: () => 150,
+    defaultProps: { src: "demo-photo.jpg", tone: "sepia", grain: 0.8, damage: 0.7, sprockets: true, dateText: "১৯৭১", caption: "যেখান থেকে সব শুরু" } }),
 ];

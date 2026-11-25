@@ -6,7 +6,7 @@ My motion graphics engine for **YouTube** (long-form and Shorts) and **Facebook*
 
 ## What's inside
 
-- **75 animation templates** covering 96 of the 100 catalogued styles (73 directly, 23 by changing a template's settings), plus extra 3D, 2D, map and story scenes:
+- **83 animation templates** covering all 100 catalogued styles plus a 4-style documentary toolkit (77 directly, 23 by changing a template's settings), plus extra 3D, 2D, map and story scenes:
 
   | Group | Templates |
   |---|---|
@@ -17,7 +17,9 @@ My motion graphics engine for **YouTube** (long-form and Shorts) and **Facebook*
   | Maps & places | `MapTour` (fly between stops with info cards), `MapArcs` (hub-to-world connections), `StormTrack` (cyclone path), `CountryHighlight` (countries light up one by one), `MapSearch` (maps-app search → fly → route with time & distance), `CountryProfile` (globe → country + stats), `CountryCompare` (true-size comparison), `EarthZoom` (space → country → village → house), `ZoomChain` (zoom through your own pictures), `MapRoute`, `MapHeatmap`, `Globe` |
   | Data | `BarChart`, `BarChartRace`, `LineChart`, `DonutChart`, `Pictogram`, `StatCounter` |
   | Social & branding | `SubscribeCTA`, `EndScreen`, `ChatStory`, `NotificationPop`, `NewsTicker`, `ChapterBar`, `DeviceMockup`, `SoftUI` |
-  | Transitions | `TransitionsReel` (fade, slide, wipe, flip, clock), `TransitionsReel2` (iris/star mask, whip pan, ink splash, light leak) |
+  | Transitions | `TransitionsReel` (fade, slide, wipe, flip, clock), `TransitionsReel2` (iris/star mask, whip pan, ink splash, light leak), `MatchCut` (shape-matched cuts with continuous push-in) |
+  | Documentary | `NewspaperReveal` (spinning headline clippings), `EvidenceBoard` (pinned photos, red string, camera tour), `RedactedDoc` (black bars wipe off hidden words), `ArchiveFilm` (old film grain, flicker, scratches, sprockets) |
+  | Hand-made looks | `Flipbook` (frame-by-frame cel: your PNG sequence on twos, onion skin, line boil), `Rotoscope` (your footage traced into ink + flat colour), `RiveScene` (Rive `.riv` animations) |
   | Abstract & shapes | `Particles`, `LiquidBlob`, `Isometric`, `MorphShapes`, `Patterns` (Bauhaus, op-art, generative) |
   | 3D | `Text3D` (real extruded 3D letters), `ThreeDHero`, `SolarSystem`, `DNAHelix`, `Tunnel3D` (wormhole), `Bars3D`, `CardCarousel`, `VoxelWorld` (fly-through), `ExplodedView`, `ClayScene` (claymation / stop-motion) |
   | 2D scenes | `Mascot` (talking cartoon narrator), `Celebration` (confetti / fireworks), `EidGreeting` (moon, lanterns, Bangla greeting), `CityNight` (day → night city), `Countdown` |
