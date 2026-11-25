@@ -216,6 +216,15 @@ Beyond the original 100: the visual vocabulary of investigation and history vide
 | 104 | Old film archive look (grain, flicker, gate weave, scratches, sprockets) | "This is old footage" | ✅ `ArchiveFilm` |
 
 All demo text in these templates is made up. Replace it with your own script, and never use a real publication's name or logo.
+## Learned from top GitHub motion libraries (105–107, added 2026-11-26)
+
+| # | Style | Best for | Engine |
+|---|---|---|---|
+| 105 | Self-drawing handwriting (stroke by stroke, Bangla shaped with harfbuzz) | Titles, quotes, signatures, "handwritten note" hooks | ✅ `Handwriting` (uses Tegaki, MIT) |
+| 106 | Rolling-reel number (digits roll, staggered, separators slide) | Subscriber/view milestones, stats, prices | ✅ `RollingNumber` (technique from number-flow) |
+| 107 | Shape burst (shock ring + swirling shapes + bouncing word) | Emphasis hits, likes, reactions, "WOW" moments | ✅ `ShapeBurst` (technique from mo·js) |
+
+See [GITHUB_TOP_RESOURCES.md](GITHUB_TOP_RESOURCES.md) for the libraries and the `motion-techniques` skill for how each technique maps to Remotion.
 ## Bangla (বাংলা) support
 
 Every template renders Bangla text with the **Hind Siliguri** font, loaded automatically. Per-character effects (`Typewriter`, `ScrambleText`, `SplitFlap`) split text by grapheme, so conjuncts like ক্ষ, স্ত্র and ন্ট stay intact. Mixed Bangla + English text works too. Display fonts that have no Bangla glyphs (Caveat in `RoughSketch`, Press Start 2P in `PixelArt`) fall back to Hind Siliguri for Bangla characters.

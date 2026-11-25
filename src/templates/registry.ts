@@ -88,6 +88,9 @@ import { NewspaperReveal, newspaperRevealSchema } from "./NewspaperReveal";
 import { EvidenceBoard, evidenceBoardSchema } from "./EvidenceBoard";
 import { RedactedDoc, redactedDocSchema } from "./RedactedDoc";
 import { ArchiveFilm, archiveFilmSchema } from "./ArchiveFilm";
+import { Handwriting, handwritingSchema, lineSeconds } from "./Handwriting";
+import { RollingNumber, rollingNumberSchema } from "./RollingNumber";
+import { ShapeBurst, shapeBurstSchema } from "./ShapeBurst";
 
 export type TemplateDef = {
   id: string;
@@ -383,4 +386,13 @@ export const TEMPLATES: TemplateDef[] = [
       "(ডেমো লেখা — নিজের স্ক্রিপ্ট দিয়ে বদলান)"] } }),
   def({ id: "ArchiveFilm", styles: [104], component: ArchiveFilm, schema: archiveFilmSchema, duration: () => 150,
     defaultProps: { src: "demo-photo.jpg", tone: "sepia", grain: 0.8, damage: 0.7, sprockets: true, dateText: "১৯৭১", caption: "যেখান থেকে সব শুরু" } }),
+
+  // ── Batch 10: techniques learned from top GitHub motion libraries ─────
+  def({ id: "Handwriting", styles: [105, 11], component: Handwriting, schema: handwritingSchema, duration: (p) => Math.ceil((p.startDelay + p.lines.reduce((a, l) => a + lineSeconds(l), 0) / p.speed) * 30) + 45,
+    defaultProps: { lines: ["আমার সোনার বাংলা", "Made by hand"], font: "atma", speed: 2.5, inkColor: "#2B2118", paper: "cream", sizeScale: 1, glow: false, startDelay: 0.3 } }),
+  def({ id: "RollingNumber", styles: [106, 15], component: RollingNumber, schema: rollingNumberSchema, duration: (p) => p.values.length * p.framesPerStep + 30,
+    defaultProps: { values: [1200, 54000, 1000000], framesPerStep: 50, prefix: "", suffix: "+", label: "subscribers", digits: "latin", grouping: true, accent: "#FFD84D" } }),
+  def({ id: "ShapeBurst", styles: [107, 45], component: ShapeBurst, schema: shapeBurstSchema, duration: (p) => Math.max(...p.bursts.map((b) => b.at)) + 60,
+    defaultProps: { shape: "mix", count: 16, swirl: 0.6, colors: ["#FFD84D", "#FF4D6D", "#4DD4FF", "#7CFFB2"], background: "#0B0F1A", bursts: [
+      { text: "WOW", at: 5, x: 0.5, y: 0.4 }, { text: "❤️", at: 45, x: 0.3, y: 0.62 }, { text: "১০০%", at: 75, x: 0.68, y: 0.6 }] } }),
 ];

@@ -25,14 +25,14 @@ Status: ✅ installed / used here · 📚 reference only (learn from it, don't i
 | [motiondivision/motion](https://github.com/motiondivision/motion) | 35.6k | MIT | 📚 spring and layout animation ideas |
 | [pmndrs/react-spring](https://github.com/pmndrs/react-spring) | 29.3k | MIT | 📚 spring physics (Remotion has its own `spring()`) |
 | [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas) | 20.2k | MIT | 📚 code-driven explainer animation, a Remotion alternative |
-| [mojs/mojs](https://github.com/mojs/mojs) | 18.9k | MIT | 📚 bursts, shapes and motion-graphics "pops" |
+| [mojs/mojs](https://github.com/mojs/mojs) | 18.9k | MIT | ✅ burst technique ported as `ShapeBurst` |
 | [theatre-js/theatre](https://github.com/theatre-js/theatre) | 13.1k | Apache-2.0 | 📚 keyframe editor for web motion |
 | [tweenjs/tween.js](https://github.com/tweenjs/tween.js) | 10.2k | MIT | 📚 easing functions |
-| [barvian/number-flow](https://github.com/barvian/number-flow) | 7.8k | MIT | 📚 rolling-number counters (stat reveals) |
+| [barvian/number-flow](https://github.com/barvian/number-flow) | 7.8k | MIT | ✅ technique ported as `RollingNumber` |
 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | 7.0k | MIT | 📚 text effects, morphs, UI motion |
 | [css-doodle/css-doodle](https://github.com/css-doodle/css-doodle) | 6.1k | MIT | 📚 generative pattern backgrounds |
 | [williamngan/pts](https://github.com/williamngan/pts) | 5.4k | Apache-2.0 | 📚 geometry and data-viz motion |
-| [gkurt/tegaki](https://github.com/gkurt/tegaki) | 3.4k | MIT | 📚 handwriting animation for any font |
+| [gkurt/tegaki](https://github.com/gkurt/tegaki) | 3.4k | MIT | ✅ installed (`tegaki` + `harfbuzzjs`), used by `Handwriting` |
 | [danielpetho/fancy](https://github.com/danielpetho/fancy) | 3.3k | MIT | 📚 fancy text and component animation |
 | [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons) | 3.2k | MIT | 📚 icon-to-icon morphing |
 | [bradley/Blotter](https://github.com/bradley/Blotter) | 3.1k | — | 📚 shader text effects |
