@@ -2,6 +2,7 @@ import { Composition, Folder } from "remotion";
 import { BRANDS } from "./brand/theme";
 import { ALL_FORMATS } from "./formats";
 import { TEMPLATES, resolveDefaults } from "./templates/registry";
+import { EARTHQUAKE_FRAMES, Earthquake } from "./videos/earthquake/Earthquake";
 
 // Every template is registered once per platform format, so you get
 // e.g. "YouTube-TitleCard", "Short-TitleCard", "FB-Reel-TitleCard", "FB-Square-TitleCard", "FB-Feed-TitleCard".
@@ -30,5 +31,8 @@ export const RemotionRoot: React.FC = () => (
         })}
       </Folder>
     ))}
+    <Folder name="Videos">
+      <Composition id="Earthquake-Short" component={Earthquake} durationInFrames={EARTHQUAKE_FRAMES} fps={30} width={1080} height={1920} />
+    </Folder>
   </>
 );
