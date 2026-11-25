@@ -92,6 +92,13 @@ import { Handwriting, handwritingSchema, lineSeconds } from "./Handwriting";
 import { RollingNumber, rollingNumberSchema } from "./RollingNumber";
 import { ShapeBurst, shapeBurstSchema } from "./ShapeBurst";
 import { GRADIENT_PRESETS, GradientLoop, gradientLoopSchema } from "./GradientLoop";
+import { LogoRipple, logoRippleSchema } from "./LogoRipple";
+import { StackTestimonial, stackTestimonialSchema } from "./StackTestimonial";
+import { OrbitCards, orbitCardsSchema } from "./OrbitCards";
+import { ProductTrack, productTrackSchema } from "./ProductTrack";
+import { Kaleidoscope, kaleidoscopeSchema } from "./Kaleidoscope";
+import { BeforeAfter, beforeAfterSchema } from "./BeforeAfter";
+import { FilmBurn, filmBurnSchema } from "./FilmBurn";
 
 export type TemplateDef = {
   id: string;
@@ -397,5 +404,27 @@ export const TEMPLATES: TemplateDef[] = [
     defaultProps: { shape: "mix", count: 16, swirl: 0.6, colors: ["#FFD84D", "#FF4D6D", "#4DD4FF", "#7CFFB2"], background: "#0B0F1A", bursts: [
       { text: "WOW", at: 5, x: 0.5, y: 0.4 }, { text: "❤️", at: 45, x: 0.3, y: 0.62 }, { text: "১০০%", at: 75, x: 0.68, y: 0.6 }] } }),
   def({ id: "GradientLoop", styles: [108, 44], component: GradientLoop, schema: gradientLoopSchema, duration: (p) => Math.round(p.loopSeconds * 30) * p.loops,
-    defaultProps: { palette: [...GRADIENT_PRESETS.sunset], background: "#1A0B2E", blobs: 5, loopSeconds: 4, loops: 2, softness: 0.7, grain: 0.6, seed: 3, title: "নতুন পর্ব", subtitle: "Gradient loop background" } }),
+    defaultProps: { palette: [...GRADIENT_PRESETS.sunset], background: "#1A0B2E", blobs: 5, loopSeconds: 4, loops: 2, softness: 0.7, motion: "drift", grain: 0.6, seed: 3, title: "নতুন পর্ব", subtitle: "Gradient loop background" } }),
+
+  // ── Batch 11: motion kinds from the user's reference links (our own builds) ──
+  def({ id: "BlurSwirl", styles: [109, 108], component: GradientLoop, schema: gradientLoopSchema, duration: (p) => Math.round(p.loopSeconds * 30) * p.loops,
+    defaultProps: { palette: [...GRADIENT_PRESETS.aurora], background: "#05060F", blobs: 6, loopSeconds: 6, loops: 1, softness: 1, motion: "swirl", grain: 0.5, seed: 11, title: "", subtitle: "" } }),
+  def({ id: "LogoRipple", styles: [110, 81], component: LogoRipple, schema: logoRippleSchema, duration: () => 120,
+    defaultProps: (b) => ({ logoSrc: "", initials: [...b.name].slice(0, 1).join(""), name: b.name, tagline: b.platform === "youtube" ? b.handle : "Motion graphics every week", color: b.color, background: "#0B0F1A", ringEvery: 15, ringCount: 6 }) }),
+  def({ id: "StackTestimonial", styles: [111, 6], component: StackTestimonial, schema: stackTestimonialSchema, duration: (p) => 10 + p.cards.length * p.framesPerCard + 40,
+    defaultProps: { heading: "দর্শকরা যা বলছেন", framesPerCard: 45, accent: "#FF4D6D", cards: [
+      { quote: "ডেমো মন্তব্য: এখানে আপনার দর্শকের আসল কমেন্ট বসান।", name: "দর্শক ১", role: "YouTube কমেন্ট" },
+      { quote: "Demo quote: replace with a real comment you have permission to show.", name: "Viewer 2", role: "Facebook comment" },
+      { quote: "ডেমো: ছোট আর নির্দিষ্ট কমেন্ট সবচেয়ে ভালো কাজ করে।", name: "দর্শক ৩", role: "YouTube কমেন্ট" }] } }),
+  def({ id: "OrbitCards", styles: [112, 21], component: OrbitCards, schema: orbitCardsSchema, duration: () => 240,
+    defaultProps: { center: "Content Engine", subtitle: "One script, every platform", turns: 1, tilt: 0.55, accent: "#FFD84D", cards: [
+      { icon: "🎬", title: "YouTube" }, { icon: "📱", title: "Shorts" }, { icon: "👍", title: "Facebook" }, { icon: "🎞️", title: "Reels" }, { icon: "🗺️", title: "Maps" }, { icon: "📊", title: "Charts" }] } }),
+  def({ id: "ProductTrack", styles: [113, 63], component: ProductTrack, schema: productTrackSchema, duration: (p) => 24 + p.features.length * p.framesPerStop + 70,
+    defaultProps: { productSrc: "", productIcon: "🎧", productName: "Product name", tagline: "Replace with your product PNG", accent: "#4DD4FF", framesPerStop: 36, features: ["৪০ ঘণ্টা ব্যাটারি", "Noise cancelling", "মাত্র ২৫০ গ্রাম"] } }),
+  def({ id: "Kaleidoscope", styles: [114, 51], component: Kaleidoscope, schema: kaleidoscopeSchema, duration: () => 150,
+    defaultProps: { src: "", segments: 10, spin: 0.6, palette: ["#FF4D6D", "#FFD84D", "#4DD4FF", "#9B5CFF", "#7CFFB2"], background: "#0B0F1A", title: "EPISODE 01", subtitle: "শুরু হলো নতুন যাত্রা", titleAt: 60 } }),
+  def({ id: "BeforeAfter", styles: [115, 20], component: BeforeAfter, schema: beforeAfterSchema, duration: () => 140,
+    defaultProps: { beforeSrc: "demo-photo.jpg", afterSrc: "demo-photo.jpg", beforeFilter: "grayscale(1) contrast(0.85) brightness(0.8) blur(1px)", beforeLabel: "আগে", afterLabel: "পরে", mode: "split", accent: "#FFD84D", title: "ডেমো: একই ছবি ফিল্টার দিয়ে" } }),
+  def({ id: "FilmBurn", styles: [116, 76], component: FilmBurn, schema: filmBurnSchema, duration: () => 120,
+    defaultProps: { fromSrc: "zoom-demo-1.jpg", toSrc: "demo-photo.jpg", burnAt: 60, burnFrames: 36, tint: "warm", seed: 4 } }),
 ];

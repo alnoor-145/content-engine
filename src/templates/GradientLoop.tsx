@@ -15,6 +15,7 @@ export const gradientLoopSchema = z.object({
   loopSeconds: z.number().min(1),
   loops: z.number().int().min(1), // how many times the loop plays in the video
   softness: z.number().min(0).max(1), // 0 = crisp shapes, 1 = very soft
+  motion: z.enum(["drift", "swirl"]), // swirl = blobs circle the centre like stirred paint
   grain: z.number().min(0).max(1),
   seed: z.number().int(),
   title: z.string(),
@@ -31,9 +32,9 @@ export const GRADIENT_PRESETS = {
 
 const hash = (n: number) => { const x = Math.sin(n * 78.233 + 12.9898) * 43758.5453; return x - Math.floor(x); };
 
-type BackdropProps = Pick<z.infer<typeof gradientLoopSchema>, "palette" | "background" | "blobs" | "loopSeconds" | "softness" | "grain" | "seed">;
+type BackdropProps = Pick<z.infer<typeof gradientLoopSchema>, "palette" | "background" | "blobs" | "loopSeconds" | "softness" | "grain" | "seed"> & { motion?: "drift" | "swirl" };
 
-export const GradientBackdrop: React.FC<BackdropProps> = ({ palette, background, blobs, loopSeconds, softness, grain, seed }) => {
+export const GradientBackdrop: React.FC<BackdropProps> = ({ palette, background, blobs, loopSeconds, softness, grain, seed, motion = "drift" }) => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
   const base = useBase();
@@ -45,8 +46,17 @@ export const GradientBackdrop: React.FC<BackdropProps> = ({ palette, background,
     // Whole-number frequencies (1 or 2 cycles per loop) keep the loop seamless.
     const fx = 1 + Math.floor(r(1) * 2);
     const fy = 1 + Math.floor(r(2) * 2);
-    const cx = 0.5 + (r(3) - 0.5) * 0.5 + Math.sin(theta * fx + r(4) * 6.283) * (0.22 + r(5) * 0.18);
-    const cy = 0.5 + (r(6) - 0.5) * 0.5 + Math.cos(theta * fy + r(7) * 6.283) * (0.22 + r(8) * 0.18);
+    let cx: number, cy: number;
+    if (motion === "swirl") {
+      // Every blob circles the centre once per loop at its own radius; inner ones lag, like stirring.
+      const rad = 0.12 + r(5) * 0.3;
+      const a = theta * (i % 2 ? 1 : 2) + r(4) * 6.283 + Math.sin(theta + r(7) * 6.283) * 0.6;
+      cx = 0.5 + Math.cos(a) * rad * 1.2;
+      cy = 0.5 + Math.sin(a) * rad;
+    } else {
+      cx = 0.5 + (r(3) - 0.5) * 0.5 + Math.sin(theta * fx + r(4) * 6.283) * (0.22 + r(5) * 0.18);
+      cy = 0.5 + (r(6) - 0.5) * 0.5 + Math.cos(theta * fy + r(7) * 6.283) * (0.22 + r(8) * 0.18);
+    }
     const size = (0.45 + r(9) * 0.45) * (1 + 0.12 * Math.sin(theta + r(10) * 6.283));
     // Colour travels around the palette once per loop (also seamless).
     const n = palette.length;

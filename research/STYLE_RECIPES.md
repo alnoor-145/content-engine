@@ -91,19 +91,29 @@ their artwork or download their files.
 
 | Reference | Kind of motion | Engine today | Gap |
 |---|---|---|---|
-| jitter.video · Round Logo: Ripple | logo with expanding ripple rings | `ShapeBurst` ring, `TitleCard` | 🗺️ `LogoRipple` |
-| jitter.video · The Stack (testimonial) | stacked cards with quotes | `QuoteCard`, `CardCarousel` | 🗺️ stacked-card testimonial |
-| jitter.video · Orbit Cards | cards orbiting a centre | `CardCarousel` (3D ring) | 🔧 orbit mode |
+| jitter.video · Round Logo: Ripple | logo with expanding ripple rings | ✅ `LogoRipple` | — |
+| jitter.video · The Stack (testimonial) | stacked cards with quotes | ✅ `StackTestimonial` | — |
+| jitter.video · Orbit Cards | cards orbiting a centre | ✅ `OrbitCards` | — |
 | jitter.video · Countdown Bold | big bold countdown | ✅ `Countdown`, `SplitFlap` | — |
-| jitter.video · Blur Swirl | blurred colour swirl | `GradientLoop`, `LiquidBlob` | 🔧 swirl mode |
+| jitter.video · Blur Swirl | blurred colour swirl | ✅ `BlurSwirl` | — |
 | jitter.video · The Edit: Nested Images | zoom through images inside images | ✅ `ZoomChain` | — |
-| jitter.video · The Track: Product Reveal | product reveal on a track | `DeviceMockup`, `ExplodedView` | 🗺️ product track reveal |
+| jitter.video · The Track: Product Reveal | product reveal on a track | ✅ `ProductTrack` | — |
 | jitter.video · Gradients Perspective Tunnel | tunnel of gradient frames | ✅ `Tunnel3D` | 🔧 flat gradient-frame tunnel |
-| jitter.video · Kaleidoscope Intro Slide | mirrored kaleidoscope intro | — | 🗺️ `Kaleidoscope` |
-| jitter.video · Before/After Split Mask | wipe between two images | `PhotoFX` | 🗺️ `BeforeAfter` |
+| jitter.video · Kaleidoscope Intro Slide | mirrored kaleidoscope intro | ✅ `Kaleidoscope` | — |
+| jitter.video · Before/After Split Mask | wipe between two images | ✅ `BeforeAfter` | — |
 | jitter.video · Gradient Background Loop | procedural gradient loop | ✅ `GradientLoop` | — |
 | motionvid.ai/templates | template gallery | — | browse for ideas |
-| uppbeat.io · Cinematic film burns | light/film burn overlays (licensed asset) | `TransitionsReel2` light leak, `ArchiveFilm` | 🔧 film-burn transition |
+| uppbeat.io · Cinematic film burns | light/film burn overlays (licensed asset) | ✅ `FilmBurn` (procedural, no stock asset) | — |
 | dribbble · All bikes together | looping vehicle illustration | `StoryScene` vehicles, `Flipbook` | — |
 | dribbble · Girl walks underwater | character walk loop, floating | `StoryScene` walking, `Flipbook` | — |
 | dribbble · Walk cycle | classic walk cycle | `Flipbook` (your drawings), `StoryScene` | — |
+
+## D. Skills installed in this project (`.claude/skills/`)
+
+| Skill | Source | Use |
+|---|---|---|
+| `motion-graphics` | awesomeclaude.ai (your E:\SKILL.md) | general video-as-code workflow |
+| `motion-broll`, `object-separation`, `sound-effects`, `explainer-default`, `explainer-engaging`, `explainer-high-energy` | motion-graphics-main.zip (MIT, Bart; SFX CC0) | B-roll for talking videos, cut out a subject (SAM 2, local), sound design, product explainers |
+| `algorithmic-art`, `canvas-design`, `frontend-design` | Anthropic's public skills (your E:\SKILL (n).md) | generative art, posters/stills, distinctive visual direction |
+
+Not installed: `academy-guide` (adds course links to answers; off-topic), `brand-guidelines` (Anthropic's own brand look), `claude-api` and `skill-creator` (already built in), `doc-coauthoring` and `internal-comms` (not for video). Missing helper files: `algorithmic-art` expects `templates/viewer.html`, `canvas-design` expects a `canvas-fonts/` folder; neither came with the single SKILL.md.

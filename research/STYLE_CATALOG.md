@@ -226,6 +226,20 @@ All demo text in these templates is made up. Replace it with your own script, an
 | 108 | Procedural gradient loop (drifting colour blobs, seamless loop, film grain) | Backgrounds, intros, quote/title cards, branded loops | ✅ `GradientLoop` (+ `GradientBackdrop` component, presets: sunset, ocean, aurora, candy, bangladesh) |
 
 See [GITHUB_TOP_RESOURCES.md](GITHUB_TOP_RESOURCES.md) for the libraries and the `motion-techniques` skill for how each technique maps to Remotion.
+## From reference links (109–116, added 2026-11-26)
+
+Our own builds of motion *kinds* seen in references (see [STYLE_RECIPES.md](STYLE_RECIPES.md)); no files or artwork copied.
+
+| # | Style | Best for | Engine |
+|---|---|---|---|
+| 109 | Blur swirl (colour blobs circle the centre, seamless loop) | Backgrounds, music, intros | ✅ `BlurSwirl` (= `GradientLoop` with `motion: "swirl"`) |
+| 110 | Round logo with ripple rings on the beat | Channel intro/outro, logo sting | ✅ `LogoRipple` |
+| 111 | Stacked testimonial cards | Viewer comments, reviews (real ones only) | ✅ `StackTestimonial` |
+| 112 | Orbit cards around a title | Features, platforms, topics | ✅ `OrbitCards` |
+| 113 | Product rides a track; feature callouts pop at stops | Product/gadget reviews, launches | ✅ `ProductTrack` |
+| 114 | Kaleidoscope intro (mirrored wedges) + title band | Episode intros, music, art | ✅ `Kaleidoscope` |
+| 115 | Before / after split mask (or circle) | Edits, renovations, comparisons | ✅ `BeforeAfter` |
+| 116 | Film burn transition (procedural) | Cinematic cuts, memories, vlogs | ✅ `FilmBurn` |
 ## Bangla (বাংলা) support
 
 Every template renders Bangla text with the **Hind Siliguri** font, loaded automatically. Per-character effects (`Typewriter`, `ScrambleText`, `SplitFlap`) split text by grapheme, so conjuncts like ক্ষ, স্ত্র and ন্ট stay intact. Mixed Bangla + English text works too. Display fonts that have no Bangla glyphs (Caveat in `RoughSketch`, Press Start 2P in `PixelArt`) fall back to Hind Siliguri for Bangla characters.

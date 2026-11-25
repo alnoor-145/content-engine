@@ -6,7 +6,7 @@ My motion graphics engine for **YouTube** (long-form and Shorts) and **Facebook*
 
 ## What's inside
 
-- **87 animation templates** covering all 100 catalogued styles plus a 4-style documentary toolkit and 3 techniques learned from top GitHub motion libraries (77 directly, 23 by changing a template's settings), plus extra 3D, 2D, map and story scenes:
+- **95 animation templates** covering all 100 catalogued styles plus a 4-style documentary toolkit and 3 techniques learned from top GitHub motion libraries (77 directly, 23 by changing a template's settings), plus extra 3D, 2D, map and story scenes:
 
   | Group | Templates |
   |---|---|
@@ -20,6 +20,7 @@ My motion graphics engine for **YouTube** (long-form and Shorts) and **Facebook*
   | Transitions | `TransitionsReel` (fade, slide, wipe, flip, clock), `TransitionsReel2` (iris/star mask, whip pan, ink splash, light leak), `MatchCut` (shape-matched cuts with continuous push-in) |
   | Documentary | `NewspaperReveal` (spinning headline clippings), `EvidenceBoard` (pinned photos, red string, camera tour), `RedactedDoc` (black bars wipe off hidden words), `ArchiveFilm` (old film grain, flicker, scratches, sprockets) |
   | From top GitHub libraries | `Handwriting` (self-drawing pen strokes, Bangla supported, via Tegaki), `RollingNumber` (rolling digit reels), `ShapeBurst` (mo·js-style emphasis bursts), `GradientLoop` (seamless procedural gradient background) |
+  | Brand & promo | `LogoRipple`, `StackTestimonial`, `OrbitCards`, `ProductTrack`, `Kaleidoscope`, `BeforeAfter`, `FilmBurn`, `BlurSwirl` |
   | Hand-made looks | `Flipbook` (frame-by-frame cel: your PNG sequence on twos, onion skin, line boil), `Rotoscope` (your footage traced into ink + flat colour), `RiveScene` (Rive `.riv` animations) |
   | Abstract & shapes | `Particles`, `LiquidBlob`, `Isometric`, `MorphShapes`, `Patterns` (Bauhaus, op-art, generative) |
   | 3D | `Text3D` (real extruded 3D letters), `ThreeDHero`, `SolarSystem`, `DNAHelix`, `Tunnel3D` (wormhole), `Bars3D`, `CardCarousel`, `VoxelWorld` (fly-through), `ExplodedView`, `ClayScene` (claymation / stop-motion) |
@@ -33,6 +34,8 @@ My motion graphics engine for **YouTube** (long-form and Shorts) and **Facebook*
 - **[Style catalog](research/STYLE_CATALOG.md)**: 100 animation and motion graphics styles, what kind of video each fits, and whether the engine has it yet
 - **[GitHub engines research](research/GITHUB_ENGINES.md)**: the open-source projects this builds on and what to add next
 - **[Journey log](JOURNEY.md)**
+
+Test stills fast (one bundle for many frames): `node scripts/stills.mjs out/stills Short-LogoRipple:60 YouTube-BeforeAfter:100`
 
 ## Quick start
 
