@@ -117,3 +117,16 @@ their artwork or download their files.
 | `algorithmic-art`, `canvas-design`, `frontend-design` | Anthropic's public skills (your E:\SKILL (n).md) | generative art, posters/stills, distinctive visual direction |
 
 Not installed: `academy-guide` (adds course links to answers; off-topic), `brand-guidelines` (Anthropic's own brand look), `claude-api` and `skill-creator` (already built in), `doc-coauthoring` and `internal-comms` (not for video). Missing helper files: `algorithmic-art` expects `templates/viewer.html`, `canvas-design` expects a `canvas-fonts/` folder; neither came with the single SKILL.md.
+
+### Added 2026-11-26 (second batch, all read before install)
+
+| Skill | Source | Use |
+|---|---|---|
+| `sn-code-video` | SenseNova (GitHub OpenSenseNova/SenseNova-Skills, MIT) — fetched from GitHub instead of running the skills-hub CLI | code-driven video workflow with capture, contact sheets, video/audio checks |
+| `lemo-opuscar` | your lemo-opuscar-main.zip (LemoLab; code MIT, guides CC BY-NC; **films you make are yours, commercial use OK, no credit needed**) — library extracted to `C:\Users\alnoo\lemo-opuscar` | 99 film styles (watercolor, ukiyo-e, satellite briefing, …) |
+| `anidoodle` | anidoodle-main.zip (Apache-2.0) | 32 code-drawn illustration/animation styles with engine |
+| `animate` | animate-main.zip (MIT) | single-file canvas animations with synthesized score |
+| `remotion-motion-graphics` | claude-remotion-skill-main.zip (MIT) — trigger line softened so it doesn't override this project's default explainer style | polished Remotion motion graphics |
+| `review-loop` | claude-motion-main.zip (MIT) | render → contact sheet → critique → fix loop |
+
+Not installed from that batch: `skills-main` (same Remotion skills already installed), `motion-graphics-main (2)` (identical copy), `remotion-main`, `hyperframes-main`, `Graphite-master`, `ant-motion-master`, `headroom-main`, `rtk-develop` (source code of apps/libraries, not video skills; RTK and Headroom are already set up), two more `motion-design` skills (name clash with the installed LottieFiles one; one is personal to another creator), `sound-design` and `web-sims` (need code outside the skill folder), `hyperframes-motion-reel` (needs the HyperFrames engine, a different renderer from this project's Remotion).
