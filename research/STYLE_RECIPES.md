@@ -2,7 +2,7 @@
 
 How to use: when asking for a video, name a recipe ("Style: Swiss International") or paste its
 rules. Each recipe is written as numbers so the result is repeatable. The project skill
-`.claude/skills/motion-graphics/SKILL.md` covers the general workflow (ask once → storyboard →
+`.claude/skills/al-nur-video-studio/parts/motion-graphics/SKILL.md` covers the general workflow (ask once → storyboard →
 build → contact sheet → render). In this repo the "build" step uses Remotion compositions instead
 of a single `scene.html`; the determinism rules are the same (every frame a pure function of time).
 
@@ -108,7 +108,9 @@ their artwork or download their files.
 | dribbble · Girl walks underwater | character walk loop, floating | `StoryScene` walking, `Flipbook` | — |
 | dribbble · Walk cycle | classic walk cycle | `Flipbook` (your drawings), `StoryScene` | — |
 
-## D. Skills installed in this project (`.claude/skills/`)
+## D. Skills installed in this project (now parts of `al-nur-video-studio`)
+
+Since 2026-12-01 every skill below is a folder in `.claude/skills/al-nur-video-studio/parts/`, not a separate skill.
 
 | Skill | Source | Use |
 |---|---|---|
