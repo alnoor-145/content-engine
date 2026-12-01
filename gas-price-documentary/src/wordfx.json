@@ -1,0 +1,1751 @@
+[
+ {
+  "at": 0.1,
+  "word": "দুই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 0.34,
+  "word": "মাস",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 0.94,
+  "word": "বারো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 1.9,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 2.5,
+  "word": "সিলিন্ডারের",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 3.1,
+  "word": "সরকারি",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 3.7,
+  "word": "দাম",
+  "icon": "tag",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 3.81,
+  "word": "এক",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 4.08,
+  "word": "হাজার",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 4.48,
+  "word": "পাঁচশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 4.88,
+  "word": "পঁচাশি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 5.28,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 6.22,
+  "word": "নভেম্বরে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 7.54,
+  "word": "সিলিন্ডার",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 8.13,
+  "word": "দুই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 8.43,
+  "word": "হাজার",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 8.87,
+  "word": "ষাট",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 9.16,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 10.02,
+  "word": "দুই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 10.36,
+  "word": "মাসে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 10.96,
+  "word": "বেড়েছে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 11.22,
+  "word": "চারশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 11.73,
+  "word": "পঁচাত্তর",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 12.42,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 13.6,
+  "word": "কেন",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 15.51,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 16.43,
+  "word": "কোথায়",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 17.35,
+  "word": "দরকারি",
+  "icon": "bulb",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 18.55,
+  "word": "ফলো",
+  "icon": "bell",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 19.15,
+  "word": "সাবস্ক্রাইব",
+  "icon": "bell",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 20.99,
+  "word": "রান্নার",
+  "icon": "stove",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 21.59,
+  "word": "সিলিন্ডারে",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 22.79,
+  "word": "LPG",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 24.18,
+  "word": "দাম",
+  "icon": "tag",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 24.89,
+  "word": "মাসে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 26.86,
+  "word": "Regulatory",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 28.15,
+  "word": "Commission",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 29.84,
+  "word": "BERC",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 30.48,
+  "word": "অক্টোবরে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 31,
+  "word": "এক",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 31.28,
+  "word": "লাফে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 31.56,
+  "word": "দুইশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 31.97,
+  "word": "বাহান্ন",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 32.39,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 32.99,
+  "word": "বেড়ে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 32.95,
+  "word": "দাম",
+  "tone": "accent",
+  "fx": [],
+  "mood": "think"
+ },
+ {
+  "at": 33.5,
+  "word": "এক",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 33.78,
+  "word": "হাজার",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 34.19,
+  "word": "আটশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 34.61,
+  "word": "সাঁইত্রিশ",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 35.29,
+  "word": "নভেম্বরে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 36.26,
+  "word": "দুইশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 36.67,
+  "word": "তেইশ",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 37.1,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 37.7,
+  "word": "বেড়ে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 37.59,
+  "word": "দুই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 37.83,
+  "word": "হাজার",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 38.19,
+  "word": "ষাট",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 38.56,
+  "word": "গাড়ির",
+  "icon": "auto",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 39.16,
+  "word": "Autogasও",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 40.26,
+  "word": "লিটার",
+  "icon": "drop",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 40.93,
+  "word": "একানব্বই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 41.6,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 41.87,
+  "word": "পঁচানব্বই",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 43.07,
+  "word": "কেন",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 43.67,
+  "word": "বাড়ছে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 44.27,
+  "word": "LPG",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 44.87,
+  "word": "Propane",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 45.81,
+  "word": "Butane",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 47.45,
+  "word": "বিদেশ",
+  "icon": "globe",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 48.3,
+  "word": "জাহাজে",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 49.32,
+  "word": "BERC",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 50,
+  "word": "বলছে",
+  "icon": "quote",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 50.68,
+  "word": "বিশ্ববাজারে",
+  "icon": "globe",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 51.28,
+  "word": "Propane",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 52.13,
+  "word": "Butane",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 52.96,
+  "word": "দাম",
+  "icon": "tag",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 53.56,
+  "word": "বেড়েছে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 53.58,
+  "word": "বেড়েছে",
+  "tone": "bad",
+  "fx": [
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 54.16,
+  "word": "জাহাজ",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 55.17,
+  "word": "মধ্যপ্রাচ্যের",
+  "icon": "globe",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 55.96,
+  "word": "যুদ্ধ",
+  "icon": "warning",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "shake",
+   "flash"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 56.6,
+  "word": "হরমুজ",
+  "icon": "warning",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "shake"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 57.68,
+  "word": "সমস্যায়",
+  "icon": "warning",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "shake"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 58.28,
+  "word": "আমদানির",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 58.89,
+  "word": "খরচ",
+  "icon": "coins",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "flash"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 59.7,
+  "word": "বেড়েছে",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 60.88,
+  "word": "বিশেষজ্ঞদের",
+  "icon": "expert",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 62.14,
+  "word": "বলছেন",
+  "icon": "quote",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 62.78,
+  "word": "জাহাজ",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 63.54,
+  "word": "হিসাব",
+  "icon": "calculator",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 64.43,
+  "word": "যাচাই",
+  "icon": "magnifier",
+  "tone": "good",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 65.03,
+  "word": "না",
+  "icon": "cross",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch"
+  ]
+ },
+ {
+  "at": 65.63,
+  "word": "ব্যবসায়ীদের",
+  "icon": "briefcase",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 66.23,
+  "word": "প্রস্তাব",
+  "icon": "paper",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 66.83,
+  "word": "মেনে",
+  "icon": "stamp",
+  "tone": "warn",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 67.97,
+  "word": "সিলিন্ডার",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 68.57,
+  "word": "না",
+  "icon": "cross",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch"
+  ]
+ },
+ {
+  "at": 69.17,
+  "word": "পাইপলাইনের",
+  "icon": "pipe",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 69.77,
+  "word": "গ্যাসেও",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 70.37,
+  "word": "টান",
+  "icon": "gap",
+  "tone": "warn",
+  "fx": [
+   "pop",
+   "shake"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 71.23,
+  "word": "প্রতিদিন",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 72,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 73.47,
+  "word": "তিনশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 73.94,
+  "word": "আশি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 74.25,
+  "word": "কোটি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 74.56,
+  "word": "ঘনফুট",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 75.64,
+  "word": "সরবরাহ",
+  "icon": "pipe",
+  "tone": "warn",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 76.87,
+  "word": "দুইশো",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 77.3,
+  "word": "সত্তর",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 77.73,
+  "word": "কোটি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 78.02,
+  "word": "ঘনফুটের",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 79.74,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 80.34,
+  "word": "ক্ষেত্রের",
+  "icon": "rig",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 80.94,
+  "word": "উৎপাদন",
+  "icon": "rig",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 81.54,
+  "word": "বছর",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 82.14,
+  "word": "কমছে",
+  "icon": "down",
+  "tone": "warn",
+  "fx": [
+   "pop",
+   "shake"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 82.74,
+  "word": "ঘাটতি",
+  "icon": "gap",
+  "tone": "warn",
+  "fx": [
+   "pop",
+   "shake"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 83.34,
+  "word": "আনতে",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 84.16,
+  "word": "LNG",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 84.96,
+  "word": "তরল",
+  "icon": "drop",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 86.42,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 87.33,
+  "word": "জাহাজ",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 88.39,
+  "word": "না",
+  "icon": "cross",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch"
+  ]
+ },
+ {
+  "at": 89.15,
+  "word": "বছর",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 89.75,
+  "word": "জুলাই",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 90.83,
+  "word": "বাজার",
+  "icon": "market",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 91.52,
+  "word": "কিনতে",
+  "icon": "cart",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 92.34,
+  "word": "আটত্রিশটি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 93.09,
+  "word": "কার্গো",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 93.83,
+  "word": "বেশি",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 94.43,
+  "word": "দামে",
+  "icon": "tag",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 95.62,
+  "word": "হিসাব",
+  "icon": "calculator",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 97.01,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 97.61,
+  "word": "আনতে",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 98.21,
+  "word": "খরচ",
+  "icon": "coins",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "flash"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 99.15,
+  "word": "বাহান্ন",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 99.64,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 100.46,
+  "word": "বিক্রি",
+  "icon": "tag",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 101.78,
+  "word": "তেইশ",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 102.26,
+  "word": "টাকায়",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 103.71,
+  "word": "ভর্তুকিতে",
+  "icon": "coins",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "flash"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 105,
+  "word": "অর্থবছরে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 105.7,
+  "word": "পঞ্চাশ",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 106.13,
+  "word": "হাজার",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 106.55,
+  "word": "কোটি",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 106.83,
+  "word": "টাকা",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 108.11,
+  "word": "কর্মকর্তারা",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 108.82,
+  "word": "বলছেন",
+  "icon": "quote",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 110.11,
+  "word": "হিসাবে",
+  "icon": "calculator",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 111.55,
+  "word": "অর্থবছরে",
+  "icon": "calendar",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 112.56,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 113.58,
+  "word": "LNG",
+  "icon": "molecule",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 114.18,
+  "word": "আমদানিতে",
+  "icon": "ship",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 114.78,
+  "word": "খরচ",
+  "icon": "coins",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "flash"
+  ],
+  "mood": "worry"
+ },
+ {
+  "at": 115.6,
+  "word": "একান্ন",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 116.03,
+  "word": "গুণ",
+  "fx": [
+   "punch"
+  ]
+ },
+ {
+  "at": 116.31,
+  "word": "বেশি",
+  "icon": "up",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch",
+   "flash"
+  ],
+  "mood": "shock"
+ },
+ {
+  "at": 118.32,
+  "word": "রান্নাঘরে",
+  "icon": "stove",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 119.11,
+  "word": "যাতায়াতে",
+  "icon": "auto",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 119.91,
+  "word": "কারখানায়",
+  "icon": "factory",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 121.18,
+  "word": "সিলিন্ডার",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 121.82,
+  "word": "কেনার",
+  "icon": "cart",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 122.45,
+  "word": "BERC-এর",
+  "icon": "building",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 123.34,
+  "word": "নির্ধারিত",
+  "icon": "check",
+  "tone": "good",
+  "fx": [
+   "pop",
+   "flashGood"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 123.94,
+  "word": "দামটা",
+  "icon": "tag",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 124.54,
+  "word": "মিলিয়ে",
+  "icon": "magnifier",
+  "tone": "good",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 125.14,
+  "word": "রান্নার",
+  "icon": "stove",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 125.74,
+  "word": "পাতিলে",
+  "icon": "pot",
+  "tone": "good",
+  "fx": [
+   "pop",
+   "flashGood"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 125.81,
+  "word": "ঢাকনা",
+  "tone": "good",
+  "fx": [
+   "flashGood"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 126.36,
+  "word": "Pressure",
+  "icon": "cooker",
+  "tone": "good",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 127.09,
+  "word": "cooker",
+  "icon": "cooker",
+  "tone": "good",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 127.69,
+  "word": "ব্যবহার",
+  "icon": "check",
+  "tone": "good",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 129.05,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 129.65,
+  "word": "কম",
+  "icon": "down",
+  "tone": "good",
+  "fx": [
+   "pop",
+   "flashGood"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 130.6,
+  "word": "প্রশ্ন",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 132.41,
+  "word": "গ্যাস",
+  "icon": "flame",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 133.46,
+  "word": "না",
+  "icon": "cross",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch"
+  ]
+ },
+ {
+  "at": 134.21,
+  "word": "চক্র",
+  "icon": "loop",
+  "tone": "bad",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 134.81,
+  "word": "কি",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 134.66,
+  "word": "থামবে",
+  "tone": "accent",
+  "fx": [
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 135.87,
+  "word": "এলাকায়",
+  "icon": "pin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "point"
+ },
+ {
+  "at": 136.92,
+  "word": "সিলিন্ডার",
+  "icon": "cylinder",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 137.52,
+  "word": "কত",
+  "icon": "question",
+  "tone": "accent",
+  "fx": [
+   "pop",
+   "punch"
+  ],
+  "mood": "think"
+ },
+ {
+  "at": 138.12,
+  "word": "টাকায়",
+  "icon": "coin",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 138.75,
+  "word": "কমেন্টে",
+  "icon": "comment",
+  "tone": "data",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 139.66,
+  "word": "ভিডিওটা",
+  "icon": "play",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ]
+ },
+ {
+  "at": 140.26,
+  "word": "পরিবারের",
+  "icon": "family",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 141.32,
+  "word": "শেয়ার",
+  "icon": "share",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 142.5,
+  "word": "দরকারি",
+  "icon": "bulb",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 143.65,
+  "word": "ফলো",
+  "icon": "bell",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ },
+ {
+  "at": 144.25,
+  "word": "সাবস্ক্রাইব",
+  "icon": "bell",
+  "tone": "accent",
+  "fx": [
+   "pop"
+  ],
+  "mood": "happy"
+ }
+]

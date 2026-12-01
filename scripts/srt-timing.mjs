@@ -17,7 +17,8 @@ export function parseSrt(text) {
     if (i < 0) continue;
     const m = lines[i].match(/(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)/);
     if (!m) continue;
-    const txt = lines.slice(i + 1).join(" ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+    // Drop HTML tags and ElevenLabs non-speech tags like "[শ্বাস নেওয়ার শব্দ]" (they are not spoken words).
+    const txt = lines.slice(i + 1).join(" ").replace(/<[^>]+>/g, "").replace(/\[[^\]]*\]/g, " ").replace(/\s+/g, " ").trim();
     if (txt) cues.push({ s: tc(m[1], m[2], m[3], m[4]), e: tc(m[5], m[6], m[7], m[8]), text: txt });
   }
   cues.sort((a, b) => a.s - b.s);
@@ -40,8 +41,13 @@ export function distributeWords(cues) {
   return words;
 }
 
-const [srtPath, audioPath, outPath] = process.argv.slice(2);
+const [srtPath, audioPath, outPath, correctionsPath] = process.argv.slice(2);
 const cues = parseSrt(readFileSync(srtPath, "utf8"));
+// Optional SRT corrections (skill §9, tier "certain" only): [{ "from": "...", "to": "...", "why": "..." }]
+if (correctionsPath) {
+  const fixes = JSON.parse(readFileSync(correctionsPath, "utf8")).changes ?? [];
+  for (const c of cues) for (const f of fixes) c.text = c.text.split(f.from).join(f.to);
+}
 const words = distributeWords(cues);
 const duration = +execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audioPath]).toString().trim();
 const report = {

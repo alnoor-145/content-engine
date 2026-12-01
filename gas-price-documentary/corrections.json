@@ -1,0 +1,12 @@
+{
+  "mode": "SRT-only (no ASR: no NVIDIA GPU on this PC)",
+  "changes": [
+    { "cue": 40, "time": "2:01.9", "from": "BERCর", "to": "BERC-এর", "why": "possessive needs hyphen after an English acronym (spelling)", "tier": "certain" }
+  ],
+  "removed_tags": [
+    { "cue": 5, "time": "0:12.5", "tag": "[শ্বাস নেওয়ার শব্দ]", "why": "ElevenLabs non-speech tag, not a spoken word" },
+    { "cue": 8, "time": "0:21.5", "tag": "[গলা ঝাড়ার শব্দ]", "why": "ElevenLabs non-speech tag" },
+    { "cue": 24, "time": "1:10.9", "tag": "[শ্বাস নেওয়ার শব্দ]", "why": "ElevenLabs non-speech tag" }
+  ],
+  "suspect": []
+}

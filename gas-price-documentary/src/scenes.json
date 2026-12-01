@@ -1,0 +1,692 @@
+{
+ "fps": 30,
+ "durationSeconds": 146.4,
+ "scenes": [
+  {
+   "id": "b01",
+   "type": "HookCard",
+   "start": 0,
+   "end": 5.61,
+   "data": {
+    "kicker": "দুই মাস আগেও",
+    "big": {
+     "from": 0,
+     "to": 1585,
+     "prefix": "৳",
+     "at": 2.82,
+     "dur": 2
+    },
+    "sub": "১২ কেজি গ্যাস সিলিন্ডারের সরকারি দাম",
+    "subAt": 1.02,
+    "icon": "cylinder"
+   }
+  },
+  {
+   "id": "b02",
+   "type": "StatCounter",
+   "start": 5.61,
+   "end": 9.61,
+   "data": {
+    "kicker": "এই নভেম্বরে",
+    "kickerAt": 5.76,
+    "from": 1585,
+    "to": 2060,
+    "prefix": "৳",
+    "at": 8.21,
+    "dur": 1,
+    "sub": "সেই একই সিলিন্ডার",
+    "subAt": 6.89,
+    "tone": "accent",
+    "icon": "cylinder"
+   }
+  },
+  {
+   "id": "b03",
+   "type": "KineticText",
+   "start": 9.61,
+   "end": 13.06,
+   "data": {
+    "lines": [
+     {
+      "text": "মাত্র ২ মাসে",
+      "at": 9.76
+     },
+     {
+      "text": "+৳৪৭৫",
+      "at": 11.3,
+      "tone": "bad",
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "type": "HookCard",
+   "start": 13.06,
+   "end": 16.89,
+   "data": {
+    "big": {
+     "text": "কিন্তু কেন?",
+     "at": 13.21
+    },
+    "sub": "টাকা আসলে যাচ্ছে কোথায়?",
+    "subAt": 15.06,
+    "icon": "wallet"
+   }
+  },
+  {
+   "id": "b05",
+   "type": "Outro",
+   "start": 16.89,
+   "end": 20.38,
+   "data": {
+    "mid": true,
+    "cardAt": 17.04,
+    "followAt": 18.63,
+    "subscribeAt": 19.04
+   }
+  },
+  {
+   "id": "b06",
+   "type": "ChapterCard",
+   "start": 20.38,
+   "end": 23.64,
+   "data": {
+    "num": "০১",
+    "title": "রান্নার সিলিন্ডারে থাকে LPG",
+    "at": 20.53,
+    "icon": "kitchen",
+    "flameAt": 21.07
+   }
+  },
+  {
+   "id": "b07",
+   "type": "KineticText",
+   "start": 23.64,
+   "end": 30.41,
+   "data": {
+    "kicker": "এর দাম প্রতি মাসে ঠিক করে",
+    "kickerAt": 23.79,
+    "lines": [
+     {
+      "text": "Bangladesh Energy",
+      "at": 25.71
+     },
+     {
+      "text": "Regulatory Commission",
+      "at": 26.94
+     },
+     {
+      "text": "সংক্ষেপে BERC",
+      "at": 29.53,
+      "tone": "accent",
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "type": "LineTrend",
+   "start": 30.41,
+   "end": 38.49,
+   "data": {
+    "title": "১২ কেজি সিলিন্ডারের সরকারি দাম",
+    "points": [
+     {
+      "label": "দুই মাস আগে",
+      "value": 1585,
+      "at": 30.759999999999998
+     },
+     {
+      "label": "অক্টোবর",
+      "value": 1837,
+      "at": 33.58,
+      "delta": "+৳২৫২",
+      "deltaAt": 31.64
+     },
+     {
+      "label": "নভেম্বর",
+      "value": 2060,
+      "at": 37.67,
+      "delta": "+৳২২৩",
+      "deltaAt": 36.34
+     }
+    ]
+   }
+  },
+  {
+   "id": "b09",
+   "type": "IconScene",
+   "start": 38.49,
+   "end": 43,
+   "data": {
+    "scene": "auto",
+    "label": "গাড়ির Autogas-ও",
+    "labelAt": 38.64,
+    "chips": [
+     {
+      "text": "লিটার প্রতি ৳৯১.৯৫",
+      "at": 41.01,
+      "tone": "accent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "type": "FlowDiagram",
+   "start": 43,
+   "end": 46.87,
+   "data": {
+    "mode": "merge",
+    "title": "LPG তৈরি হয়",
+    "nodes": [
+     {
+      "text": "Propane",
+      "at": 44.78
+     },
+     {
+      "text": "Butane",
+      "at": 45.89
+     },
+     {
+      "text": "LPG",
+      "at": 43.91,
+      "tone": "accent"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b11",
+   "type": "IconScene",
+   "start": 46.87,
+   "end": 49.25,
+   "data": {
+    "scene": "ship",
+    "label": "যা আসে বিদেশ থেকে জাহাজে করে",
+    "labelAt": 47.19
+   }
+  },
+  {
+   "id": "b12",
+   "type": "ListReveal",
+   "start": 49.25,
+   "end": 55.1,
+   "data": {
+    "title": "BERC বলছে",
+    "titleAt": 49.4,
+    "items": [
+     {
+      "text": "বিশ্ববাজারে Propane আর Butane-এর দাম বেড়েছে",
+      "at": 50.76,
+      "icon": "up"
+     },
+     {
+      "text": "বেড়েছে জাহাজ ভাড়াও",
+      "at": 53.66,
+      "icon": "ship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b13",
+   "type": "MapZoom",
+   "start": 55.1,
+   "end": 60.17,
+   "data": {
+    "fit": [
+     [
+      44,
+      3
+     ],
+     [
+      96,
+      31
+     ]
+    ],
+    "highlight": [
+     "Bangladesh"
+    ],
+    "route": [
+     [
+      50.6,
+      26.2
+     ],
+     [
+      53.5,
+      26.4
+     ],
+     [
+      56.3,
+      26.55
+     ],
+     [
+      57.6,
+      24.6
+     ],
+     [
+      60.5,
+      22.2
+     ],
+     [
+      66,
+      18.5
+     ],
+     [
+      72.5,
+      10.5
+     ],
+     [
+      78,
+      5.6
+     ],
+     [
+      82,
+      5.8
+     ],
+     [
+      86.5,
+      12.5
+     ],
+     [
+      90,
+      19.5
+     ],
+     [
+      91.7,
+      22.2
+     ]
+    ],
+    "routeAt": 55.25,
+    "routeDur": 4.2,
+    "pulse": {
+     "lonlat": [
+      56.3,
+      26.55
+     ],
+     "at": 56.68
+    },
+    "labels": [
+     {
+      "text": "মধ্যপ্রাচ্য",
+      "lonlat": [
+       50.5,
+       21.5
+      ],
+      "at": 55.25,
+      "dx": 30,
+      "dy": 20
+     },
+     {
+      "text": "হরমুজ প্রণালী",
+      "lonlat": [
+       56.3,
+       26.55
+      ],
+      "at": 56.68,
+      "tone": "bad",
+      "dx": -20,
+      "dy": -70
+     },
+     {
+      "text": "বাংলাদেশ",
+      "lonlat": [
+       90.3,
+       24.2
+      ],
+      "at": 58.3,
+      "dx": 0,
+      "dy": -60
+     }
+    ],
+    "chip": {
+     "text": "আমদানির খরচ আরও বেড়েছে",
+     "at": 58.3,
+     "tone": "bad"
+    }
+   }
+  },
+  {
+   "id": "b14",
+   "type": "QuoteCard",
+   "start": 60.17,
+   "end": 67.61,
+   "data": {
+    "kicker": "তবে",
+    "by": "জ্বালানি বিশেষজ্ঞদের কেউ কেউ বলছেন",
+    "byAt": 60.57,
+    "quote": "জাহাজ ভাড়ার হিসাব ঠিকমতো যাচাই না করেই ব্যবসায়ীদের প্রস্তাব মেনে নেওয়া হয়",
+    "quoteAt": 62.86,
+    "mark": {
+     "text": "যাচাই না করেই",
+     "at": 64.51
+    }
+   }
+  },
+  {
+   "id": "b15",
+   "type": "ChapterCard",
+   "start": 67.61,
+   "end": 70.77,
+   "data": {
+    "num": "০২",
+    "title": "পাইপলাইনের গ্যাসেও টান",
+    "sub": "শুধু সিলিন্ডার না",
+    "at": 67.76,
+    "icon": "pipeline"
+   }
+  },
+  {
+   "id": "b16",
+   "type": "BarCompare",
+   "start": 70.77,
+   "end": 79.1,
+   "data": {
+    "title": "দেশে প্রতিদিন গ্যাস (কোটি ঘনফুট)",
+    "titleAt": 70.92,
+    "bars": [
+     {
+      "label": "দরকার",
+      "value": 380,
+      "valueText": "প্রায় ৩৮০",
+      "at": 73.55,
+      "tone": "data"
+     },
+     {
+      "label": "সরবরাহ",
+      "value": 270,
+      "valueText": "সর্বোচ্চ ২৭০-এর মতো",
+      "at": 76.95,
+      "tone": "warn"
+     }
+    ],
+    "gap": {
+     "text": "ঘাটতি",
+     "at": 78.82
+    }
+   }
+  },
+  {
+   "id": "b17",
+   "type": "IconScene",
+   "start": 79.1,
+   "end": 82.37,
+   "data": {
+    "scene": "rig",
+    "label": "নিজেদের গ্যাসক্ষেত্রের উৎপাদন",
+    "labelAt": 79.25,
+    "shrinkAt": 81.24,
+    "chips": [
+     {
+      "text": "প্রতি বছর কমছে",
+      "at": 81.24,
+      "tone": "bad"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b18",
+   "type": "KineticText",
+   "start": 82.37,
+   "end": 86.8,
+   "data": {
+    "kicker": "ঘাটতি মেটাতে আনতে হচ্ছে",
+    "kickerAt": 82.52,
+    "lines": [
+     {
+      "text": "LNG",
+      "at": 84.23,
+      "tone": "accent",
+      "big": true
+     },
+     {
+      "text": "তরল করা প্রাকৃতিক গ্যাস",
+      "at": 84.72
+     }
+    ]
+   }
+  },
+  {
+   "id": "b19",
+   "type": "StatCounter",
+   "start": 86.8,
+   "end": 94.51,
+   "data": {
+    "kicker": "চুক্তির জাহাজ ঠিকমতো না আসায়",
+    "kickerAt": 86.95,
+    "sub": "এ বছর জুলাই পর্যন্তই খোলা বাজার থেকে",
+    "subAt": 89.07,
+    "from": 0,
+    "to": 38,
+    "suffix": "টি",
+    "unit": "কার্গো",
+    "at": 91.6,
+    "dur": 1.4,
+    "note": {
+     "text": "অনেক বেশি দামে",
+     "at": 93.46,
+     "tone": "bad"
+    },
+    "pictogram": {
+     "count": 38,
+     "at": 91.6,
+     "dur": 1.4
+    }
+   }
+  },
+  {
+   "id": "b20",
+   "type": "ChapterCard",
+   "start": 94.51,
+   "end": 96.11,
+   "data": {
+    "num": "০৩",
+    "title": "এখানেই আসল হিসাব",
+    "at": 94.66,
+    "icon": "scale"
+   }
+  },
+  {
+   "id": "b21",
+   "type": "SplitVS",
+   "start": 96.11,
+   "end": 102.84,
+   "data": {
+    "title": "প্রতি ইউনিট গ্যাস, গড়ে",
+    "titleAt": 96.26,
+    "left": {
+     "label": "আনতে খরচ",
+     "value": "প্রায় ৳৫২",
+     "at": 98.06,
+     "tone": "bad"
+    },
+    "right": {
+     "label": "বিক্রি",
+     "value": "প্রায় ৳২৩",
+     "at": 100.54,
+     "tone": "data"
+    }
+   }
+  },
+  {
+   "id": "b22",
+   "type": "StatCounter",
+   "start": 102.84,
+   "end": 109.47,
+   "data": {
+    "kicker": "বাকিটা যাচ্ছে ভর্তুকিতে",
+    "kickerAt": 102.99,
+    "from": 0,
+    "to": 50000,
+    "prefix": "৳",
+    "suffix": " কোটি",
+    "at": 105.78,
+    "dur": 1.4,
+    "sub": "এই অর্থবছরে ছাড়াতে পারে",
+    "subAt": 107.19,
+    "note": {
+     "text": "কর্মকর্তারা বলছেন",
+     "at": 108.19,
+     "tone": "muted"
+    },
+    "tone": "bad",
+    "icon": "coins"
+   }
+  },
+  {
+   "id": "b23",
+   "type": "BarCompare",
+   "start": 109.47,
+   "end": 116.68,
+   "data": {
+    "title": "গত অর্থবছরে খরচ",
+    "bars": [
+     {
+      "label": "দেশে গ্যাস খোঁজা",
+      "value": 1,
+      "valueText": "",
+      "at": 112.36,
+      "tone": "data"
+     },
+     {
+      "label": "LNG আমদানি",
+      "value": 51,
+      "valueText": "৫১ গুণ বেশি",
+      "at": 113.66,
+      "tone": "bad"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b24",
+   "type": "ListReveal",
+   "start": 116.68,
+   "end": 120.79,
+   "data": {
+    "title": "এর চাপ পড়ছে",
+    "titleAt": 116.83,
+    "items": [
+     {
+      "text": "রান্নাঘরে",
+      "at": 118.4,
+      "icon": "stove"
+     },
+     {
+      "text": "যাতায়াতে",
+      "at": 119.19,
+      "icon": "auto"
+     },
+     {
+      "text": "কারখানায়",
+      "at": 119.99,
+      "icon": "factory"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b25",
+   "type": "IconScene",
+   "start": 120.79,
+   "end": 124.91,
+   "data": {
+    "scene": "pricecheck",
+    "label": "কেনার আগে BERC-এর নির্ধারিত দাম মিলিয়ে নিন",
+    "labelAt": 121.26,
+    "checkAt": 124.3
+   }
+  },
+  {
+   "id": "b26",
+   "type": "ListReveal",
+   "start": 124.91,
+   "end": 129.97,
+   "data": {
+    "title": "রান্নার সময়",
+    "titleAt": 125.06,
+    "items": [
+     {
+      "text": "পাতিলে ঢাকনা দিন",
+      "at": 125.61,
+      "icon": "pot"
+     },
+     {
+      "text": "Pressure cooker ব্যবহার করুন",
+      "at": 126.44,
+      "icon": "cooker"
+     }
+    ],
+    "footer": {
+     "text": "এতে গ্যাস কম লাগে",
+     "at": 128.85,
+     "tone": "good"
+    }
+   }
+  },
+  {
+   "id": "b27",
+   "type": "FlowDiagram",
+   "start": 129.97,
+   "end": 135.19,
+   "data": {
+    "mode": "loop",
+    "title": "এই চক্র কি থামবে?",
+    "titleAt": 133.99,
+    "note": {
+     "text": "নিজেদের গ্যাস খোঁজায় জোর না দিলে",
+     "at": 131.88
+    },
+    "nodes": [
+     {
+      "text": "LNG আমদানি",
+      "at": 130.12
+     },
+     {
+      "text": "বেশি খরচ",
+      "at": 130.52
+     },
+     {
+      "text": "ভর্তুকি",
+      "at": 130.92000000000002
+     },
+     {
+      "text": "দাম বাড়ে",
+      "at": 131.32,
+      "tone": "bad"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b28",
+   "type": "Outro",
+   "start": 135.19,
+   "end": 146.4,
+   "data": {
+    "question": "আপনার এলাকায় এখন সিলিন্ডার কত টাকায় কিনছেন?",
+    "questionAt": 135.34,
+    "chips": [
+     {
+      "text": "কমেন্টে লিখুন",
+      "at": 138.83,
+      "icon": "💬"
+     },
+     {
+      "text": "পরিবারের সবার সাথে শেয়ার করুন",
+      "at": 139.74,
+      "icon": "↗"
+     }
+    ],
+    "cardAt": 142.22,
+    "followAt": 143.73,
+    "subscribeAt": 144.11
+   }
+  }
+ ]
+}
